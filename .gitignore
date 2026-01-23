@@ -1,0 +1,33 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+terraform.tfvars
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.html
+*.md.bak
+create_*.py
+convert_*.sh
+Guardar
+
+# Archivos de desarrollo
+arquitectura_aws_*.pdf
+avasa_data_ml_architecture.png
